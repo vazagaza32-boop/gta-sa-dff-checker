@@ -1,11 +1,101 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SA Model Viewer</title><link rel="stylesheet" href="style.css"></head>
-<body><header><img src="icons/box.svg" alt=""><strong>SA Model Viewer</strong><span>GTA San Andreas</span><button id="theme" aria-label="Включить тёмную тему" title="Сменить тему"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg></button></header>
+<body><header><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" />
+</svg>
+<strong>SA Model Viewer</strong><span>GTA San Andreas</span><button id="theme" aria-label="Включить тёмную тему" title="Сменить тему"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg></button></header>
 <main><section class="view" id="view" aria-label="Окно 3D">
-<div class="tools"><button id="reset" title="Сбросить камеру" aria-label="Сбросить камеру"><img src="icons/rotate-ccw.svg" alt=""></button><button id="grid" title="Сетка" aria-label="Сетка" aria-pressed="true"><img src="icons/grid-3x3.svg" alt=""></button></div>
-<div class="empty" id="empty"><img src="icons/box.svg" alt=""><h1>Открой скин</h1><p>Перетащи DFF и TXD сюда или выбери их в панели файлов.</p></div>
+<div class="tools"><button id="reset" title="Сбросить камеру" aria-label="Сбросить камеру"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+</svg>
+</button><button id="grid" title="Сетка" aria-label="Сетка" aria-pressed="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M3 15h18" />
+  <path d="M9 3v18" />
+  <path d="M15 3v18" />
+</svg>
+</button></div>
+<div class="empty" id="empty"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+  <path d="m3.3 7 8.7 5 8.7-5" />
+  <path d="M12 22V12" />
+</svg>
+<h1>Открой скин</h1><p>Перетащи DFF и TXD сюда или выбери их в панели файлов.</p></div>
 <div class="hint">Перетаскивание — вращение · Колесо или щипок — масштаб</div></section>
-<aside><section><h2>Файлы скина</h2><label class="picker"><img src="icons/upload.svg" alt=""><span>Выбрать DFF и TXD</span><input id="files" type="file" accept=".dff,.txd" multiple></label><dl><div><dt>DFF</dt><dd id="dff">Модель не выбрана</dd></div><div><dt>TXD</dt><dd id="txd">Текстуры не выбраны</dd></div></dl><p id="status" role="status">Файлы открываются только в браузере.</p></section>
-<section><h2><label for="animation">Анимация</label></h2><div class="playback"><select id="animation" disabled><option value="idle">Обычная стойка</option><option value="rest">Исходная поза DFF</option></select><button id="play" aria-label="Пауза" title="Пауза" disabled><img src="icons/pause.svg" alt=""></button></div><p id="rig">Для анимаций нужен DFF с привязкой к костям.</p></section>
+<aside><section><h2>Файлы скина</h2><label class="picker"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3v12" />
+  <path d="m17 8-5-5-5 5" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+</svg>
+<span>Выбрать DFF и TXD</span><input id="files" type="file" accept=".dff,.txd" multiple></label><dl><div><dt>DFF</dt><dd id="dff">Модель не выбрана</dd></div><div><dt>TXD</dt><dd id="txd">Текстуры не выбраны</dd></div></dl><p id="status" role="status">Файлы открываются только в браузере.</p></section>
+<section><h2><label for="animation">Анимация</label></h2><div class="playback"><select id="animation" disabled><option value="idle">Обычная стойка</option><option value="rest">Исходная поза DFF</option></select><button id="play" aria-label="Пауза" title="Пауза" disabled><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" />
+</svg>
+</button></div><label>Загрузить ped.ifp <input id="ifp" type="file" accept=".ifp"></label><p id="ifpStatus">IFP сохраняется в браузере.</p><p id="rig">Для анимаций нужен DFF с привязкой к костям.</p></section>
 <section><h2><label for="light">Освещение</label></h2><select id="light"><option value="day">Дневное</option><option value="soft">Мягкое</option><option value="night">Вечернее</option></select></section></aside></main>
 <script src="viewer.js" defer></script></body></html>

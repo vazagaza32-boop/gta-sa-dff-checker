@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SA Model Viewer</title><link rel="stylesheet" href="style.css"></head>
+<body><header><img src="icons/box.svg" alt=""><strong>SA Model Viewer</strong><span>GTA San Andreas</span><button id="theme" aria-label="Включить тёмную тему" title="Сменить тему"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg></button></header>
+<main><section class="view" id="view" aria-label="Окно 3D">
+<div class="tools"><button id="reset" title="Сбросить камеру" aria-label="Сбросить камеру"><img src="icons/rotate-ccw.svg" alt=""></button><button id="grid" title="Сетка" aria-label="Сетка" aria-pressed="true"><img src="icons/grid-3x3.svg" alt=""></button></div>
+<div class="empty" id="empty"><img src="icons/box.svg" alt=""><h1>Открой скин</h1><p>Перетащи DFF и TXD сюда или выбери их в панели файлов.</p></div>
+<div class="hint">Перетаскивание — вращение · Колесо или щипок — масштаб</div></section>
+<aside><section><h2>Файлы скина</h2><label class="picker"><img src="icons/upload.svg" alt=""><span>Выбрать DFF и TXD</span><input id="files" type="file" accept=".dff,.txd" multiple></label><dl><div><dt>DFF</dt><dd id="dff">Модель не выбрана</dd></div><div><dt>TXD</dt><dd id="txd">Текстуры не выбраны</dd></div></dl><p id="status" role="status">Файлы открываются только в браузере.</p></section>
+<section><h2><label for="animation">Анимация</label></h2><div class="playback"><select id="animation" disabled><option value="idle">Обычная стойка</option><option value="rest">Исходная поза DFF</option></select><button id="play" aria-label="Пауза" title="Пауза" disabled><img src="icons/pause.svg" alt=""></button></div><p id="rig">Для анимаций нужен DFF с привязкой к костям.</p></section>
+<section><h2><label for="light">Освещение</label></h2><select id="light"><option value="day">Дневное</option><option value="soft">Мягкое</option><option value="night">Вечернее</option></select></section></aside></main>
+<script src="viewer.js" defer></script></body></html>
